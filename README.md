@@ -1,8 +1,22 @@
 # aoba-lp
 
-あおば中央法務不動産のチラシ・DM用の専用ページ置き場です。Cloudflare Workers（静的サイト）で公開します。公開するファイルは `public/` の中に置きます。
+あおば中央法務不動産のチラシ・DM用の専用ページ置き場です。
+GitHubのmainに置くと、Cloudflare Workers（静的サイト）で自動公開されます。
 
-- `public/cesar/` → `/cesar/` … セザール第二宮城野原 ご所有者様向け（DM用）
-- `public/index.html` → `/` … 会社ホームページ（aoba-re.co.jp）へ転送
+公開アドレス：https://aoba-lp.aoba-re.workers.dev/
 
-ルール：物件ごとにフォルダを1つ作る。ページに所有者の氏名・部屋番号は載せない。全ページ検索に出さない（noindex）。
+| ページ | 物件 | 種類 |
+|---|---|---|
+| /daito/ | ダイトシティ愛宕橋 | 購入希望者版 |
+| /goshobashi/ | 五橋パーク・ホームズ仙台中央アーバンコート | 買取・仲介版（3,300万円前後） |
+| /grandpalace/ | グランドパレス宮町ソレアード | 購入希望者版 |
+| /cesar/ | セザール第二宮城野原 | 買取・仲介版（1,700万円前後） |
+
+## 作り方
+- 物件を増やす：`tools/make_lp.py` の PROPS に1件足して `python3 tools/make_lp.py` を実行し、mainにpush
+- 見た目：`tools/lp.css`、ロゴ：`public/assets/logo.jpg`
+
+## 守ること
+- このリポジトリは公開（Public）。**所有者の氏名・住所・部屋番号・登記の情報は絶対に置かない**
+- 全ページ検索に出さない（noindex。`public/_headers` でも指定）
+- Cloudflareのサブドメイン（aoba-re）とWorker名（aoba-lp）は変えない。変えると配布済みDMのQRが開かなくなる
