@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>セザール第二宮城野原 ご所有者様へ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 落ち着いた、誠実な地元の不動産会社からの手紙
+   IDEA: 所有者に届いた封書の続き。DMと同じ「2つの方法」を、手に取れる2枚のカードで見せる
+   PICTURE: 買取／仲介の2枚の提案カード（金額入り）が最初の画面の主役
+   COLOUR and TYPE: 深い葉の緑（ロゴの色）＋温かい紙色＋柿色の行動ボタン。見出しはNoto Serif JP、本文はNoto Sans JP
+   LAYOUT: 1列。電話ボタンは常に手の届く位置。スマホ優先 */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f4ee,#141816);--paper:light-dark(#ffffff,#1d2320);--ink:light-dark(#1f2522,#ece9e2);
+--sub:light-dark(#525a56,#b4bab6);--line:light-dark(#d9d3c6,#36403b);--leaf:light-dark(#145c4f,#7fc4b2);
+--leafbg:light-dark(#145c4f,#0f3d35);--soft:light-dark(#eaf2ef,#1f2d29);--act:light-dark(#c4561c,#e57a3c);--onact:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif JP",serif;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,4.4vw,30px);margin-bottom:18px}
+a{color:var(--leaf)}
+.wrap{max-width:880px;margin:0 auto}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:light-dark(rgba(255,255,255,.94),rgba(20,24,22,.94));backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(4vw,14px)}
+.top img{height:34px;width:auto;display:block;border-radius:2px}
+.tel-s{display:inline-flex;align-items:center;gap:6px;background:var(--act);color:var(--onact);text-decoration:none;font-weight:700;padding:10px 14px;border-radius:999px;font-size:15px;min-height:44px;white-space:nowrap}
+.hero{background:var(--leafbg);color:#fff}
+.hero .to{display:inline-block;border:1px solid rgba(255,255,255,.55);padding:3px 12px;border-radius:999px;font-size:14px;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,46px);font-weight:900}
+.hero h1 small{display:block;font-size:.58em;font-weight:700;margin-top:8px;opacity:.92}
+.hero p{max-width:40em;color:#e3efeb;margin:16px 0 0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.opt{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px 20px 18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.opt .k{font-weight:700;color:var(--leaf);font-size:15px}
+.opt .k span{color:var(--sub);font-weight:500;font-size:13px;margin-left:6px}
+.opt .p{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(34px,6vw,44px);line-height:1.15;margin:8px 0 2px;white-space:nowrap}
+.opt .p small{font-size:.42em;margin-left:4px}
+.opt .c{font-size:13px;color:var(--sub);margin:0 0 12px}
+.opt ul{margin:0;padding:12px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:6px;font-size:15px}
+.opt li{padding-left:1.4em;position:relative}.opt li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:5px;border:solid var(--leaf);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.either{margin-top:18px;background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.5);border-radius:10px;padding:12px 16px;text-align:center;font-weight:700}
+.fine{font-size:13px;color:var(--sub);margin:10px 0 0}.hero .fine{color:#cfe1db}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn.act{background:var(--act);color:var(--onact)}.btn.ghost{background:#fff;color:#145c4f}
+.btn:focus-visible,.tel-s:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+.who{font-weight:700;margin:0 0 12px}
+.wants{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wants li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;align-items:start}
+.wants b{background:var(--soft);color:var(--leaf);border-radius:6px;text-align:center;font-size:14px;padding:2px 0}
+.match{margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--soft);font-weight:700;text-align:center}
+.ok{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.ok div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}
+.ok b{display:block;color:var(--leaf);margin-bottom:4px}.ok span{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--soft);color:var(--leaf)}tbody th{white-space:nowrap;width:7.5em;color:var(--sub);font-weight:500}
+.camp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.camp div{background:var(--paper);border:2px solid var(--leaf);border-radius:12px;padding:16px}
+.camp small{color:var(--sub);display:block}.camp strong{font-family:"Noto Serif JP",serif;font-size:22px;display:block;margin:2px 0}
+.until{display:inline-block;background:var(--leaf);color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;font-size:14px;margin-bottom:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;border:2px solid var(--leaf);color:var(--leaf);display:grid;place-items:center;font-weight:900;font-family:"Noto Serif JP",serif}
+.steps b{display:block}.steps span{color:var(--sub);font-size:15px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{margin:0 0 14px;color:var(--sub)}
+.contact{background:var(--leafbg);color:#fff}
+.contact h2{color:#fff}
+.telbig{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(34px,8vw,52px);font-weight:900;color:#fff;text-decoration:none;line-height:1.2}
+.contact .sub{color:#d6e6e1}
+form{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px;margin-top:24px;display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+label em{font-style:normal;font-weight:500;color:var(--sub);font-size:13px}
+input,select,textarea{font:16px/1.5 inherit;font-family:inherit;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:500;min-height:44px;cursor:pointer}
+.chips input{width:auto;min-height:0}
+.done{display:none;background:var(--soft);border-radius:10px;padding:14px;color:var(--ink)}
+.done pre{white-space:pre-wrap;font:14px/1.6 inherit;font-family:inherit;margin:8px 0 0}
+.co{font-size:15px}.co th{width:8.5em}
+footer{text-align:center;font-size:13px;color:var(--sub);padding:24px 16px 90px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:light-dark(rgba(255,255,255,.96),rgba(20,24,22,.96));border-top:1px solid var(--line)}
+.dock a{flex:1;min-height:50px;font-size:16px}
+@media(max-width:700px){.opts,.ok,.camp{grid-template-columns:minmax(0,1fr)}.top .tel-s{display:none}.dock{display:flex}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack th{padding-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px}.stack td::before{content:attr(data-l)"：";font-weight:700;color:var(--leaf)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.opt{transition:transform .2s}.opt:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="data:image/jpeg;base64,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" alt="あおば中央法務不動産株式会社">
+  <a class="tel-s" href="tel:0223527027">お電話 022-352-7027</a>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <span class="to">セザール第二宮城野原 ご所有者様へ</span>
+  <h1><span style="white-space:nowrap">セザール第二宮城野原</span>の<span style="white-space:nowrap">ご売却、</span><small>2つの方法でご提案します。</small></h1>
+  <p>お手紙をご覧いただき、ありがとうございます。当社では、お部屋を当社で買い取らせていただく方法と、このマンションを探しているお客様にご紹介する方法の、どちらでもお手伝いできます。ご売却のご予定がなくても構いません。</p>
+  <div class="opts">
+    <article class="opt">
+      <div class="k">当社が買い取る場合<span>早く・確実に</span></div>
+      <div class="p">1,700万円<small>前後</small></div>
+      <p class="c">当社買取のご提示額</p>
+      <ul><li>購入者を探す期間がなく、最短数週間でお引き渡し</li><li>仲介手数料はかかりません</li><li>リフォーム・お掃除・荷物の片付けも不要</li><li>広告や内覧がなく、ご近所に知られません</li></ul>
+    </article>
+    <article class="opt">
+      <div class="k">購入希望の方へ仲介する場合<span>より高く</span></div>
+      <div class="p">1,700万円<small>以上も</small></div>
+      <p class="c">目指すことができます</p>
+      <ul><li>このマンションを探しているお客様がいます</li><li>相場に近い、より高い価格をめざせます</li><li>リフォーム前提のお客様なので、お部屋の状態は問いません</li><li>期間中は仲介手数料が半額</li></ul>
+    </article>
+  </div>
+  <div class="either">どちらにするか決めていなくても大丈夫です。両方を比べてから、お選びいただけます。</div>
+  <p class="fine">※買取金額は、お部屋を拝見したうえで正式にご提示いたします。仲介での売却価格は相場や時期によって異なり、お約束するものではありません。</p>
+  <div class="cta-row">
+    <a class="btn act" href="#contact">金額だけ聞いてみる</a>
+    <a class="btn ghost" href="tel:0223527027">電話で相談 022-352-7027</a>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>購入希望のお客様が探している条件</h2>
+  <div class="card">
+    <p class="who">転勤で仙台に来られる、小学生のお子様がいるご家族です。</p>
+    <ul class="wants">
+      <li><b>学区</b><span>お子様の転校先として、宮城野小学校・宮城野中学校の学区で探しています</span></li>
+      <li><b>交通</b><span>JR仙石線「宮城野原」駅まで歩ける場所を希望されています</span></li>
+      <li><b>通勤</b><span>仙台駅まで電車で2駅ほどの近さが条件です</span></li>
+      <li><b>建物</b><span>40戸ほどの落ち着いた規模の、鉄筋コンクリート造のマンションを希望されています</span></li>
+    </ul>
+    <div class="match">セザール第二宮城野原は、このすべての条件に当てはまります。</div>
+  </div>
+  <div class="ok">
+    <div><b>どれだけ汚れていてもOK</b><span>購入後にリフォームして住まれるため、傷・汚れ・設備の古さもそのままで大丈夫です。</span></div>
+    <div><b>すぐにご契約可能</b><span>購入の準備が整っているお客様です。お話がまとまれば、すぐにご契約いただけます。</span></div>
+    <div><b>金額だけでも歓迎</b><span>「いくらで売れるのか知りたいだけ」というお問い合わせでも構いません。</span></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>買取と仲介、どちらが合っていますか</h2>
+  <table class="stack">
+    <thead><tr><th></th><th>当社の買取</th><th>購入希望の方への仲介</th></tr></thead>
+    <tbody>
+      <tr><th>売却価格</th><td>1,700万円前後</td><td>1,700万円以上もめざせます</td></tr>
+      <tr><th>売れるまで</th><td>最短で数週間。時期を決めやすい</td><td>お客様との条件調整しだい</td></tr>
+      <tr><th>仲介手数料</th><td>かかりません</td><td>かかります（期間中は半額）</td></tr>
+      <tr><th>ご近所</th><td>広告・内覧がなく知られにくい</td><td>ご紹介のみで進めることもできます</td></tr>
+      <tr><th>向いている方</th><td>早く・確実に・内密に売りたい方</td><td>少しでも高く売りたい方</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <span class="until">2027年3月31日まで</span>
+  <h2>期間限定のご案内</h2>
+  <div class="camp">
+    <div><small>仲介でご売却の場合</small><strong>仲介手数料 半額</strong><span>期間中に専任媒介契約を結んだ売主様が対象です。</span></div>
+    <div><small>相続したお部屋の場合</small><strong>相続登記の手数料 0円</strong><span>相続したマンションのご売却を当社にお任せいただいた方が対象です。</span></div>
+  </div>
+  <p class="fine">※2つのキャンペーンの併用はできません。相続登記は提携司法書士が行い、登録免許税などの税金・実費は別途かかります。その他条件はお問い合わせください。</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>ご売却までの流れ</h2>
+  <ol class="steps">
+    <li><div><b>ご相談・無料査定</b><span>お電話かフォームでご連絡ください。お部屋の状態と周辺の取引から、目安の金額をお伝えします。</span></div></li>
+    <li><div><b>買取か仲介かを一緒に選ぶ</b><span>両方の金額と期間を比べてから決められます。この時点で費用はかかりません。</span></div></li>
+    <li><div><b>売買契約</b><span>条件がまとまったら契約を結びます。重要な説明は宅地建物取引士が行います。</span></div></li>
+    <li><div><b>決済・お引き渡し</b><span>代金を受け取り、鍵をお渡しします。住宅ローンの返済も同じ日にまとめて行えます。</span></div></li>
+  </ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>よくあるご質問</h2>
+  <details><summary>住宅ローンが残っていても売れますか？</summary><p>売れます。売却代金でローンを返し、同じ日に抵当権を抹消するのが一般的です。</p></details>
+  <details><summary>住んだまま売ることはできますか？</summary><p>できます。お引き渡しの日は、お住み替えの予定に合わせてご相談いただけます。</p></details>
+  <details><summary>家具や荷物が残ったままでも大丈夫ですか？</summary><p>大丈夫です。当社の買取でも、リフォーム前提のお客様への仲介でも、お部屋の状態は問いません。</p></details>
+  <details><summary>相続した部屋で、名義が親のままです。</summary><p>売却の前に相続登記が必要です。提携の司法書士とまとめてお手伝いします。</p></details>
+  <details><summary>問い合わせたら、必ず売らないといけませんか？</summary><p>いいえ。金額を聞くだけでも構いません。売るかどうかは、お話を聞いてからゆっくりお決めください。</p></details>
+</div></section>
+
+<section class="contact band" id="contact"><div class="wrap">
+  <h2>まずはお気軽にご相談ください</h2>
+  <p class="sub">お電話には担当の荒川が出ます。金額だけのお問い合わせでも構いません。</p>
+  <a class="telbig" href="tel:0223527027">022-352-7027</a>
+  <p class="sub" style="margin:4px 0 0">担当 荒川の携帯　<a href="tel:09020204443" style="color:#fff">090-2020-4443</a>（9:00〜22:00）</p>
+  <form id="f" novalidate>
+    <label>お名前<input id="nm" name="nm" autocomplete="name" required></label>
+    <label>お電話番号<input id="tl" name="tl" type="tel" autocomplete="tel" inputmode="tel" required></label>
+    <label>お部屋番号 <em>分かる範囲で</em><input id="rm" name="rm" placeholder="例：305号室"></label>
+    <div><label style="margin-bottom:6px">ご相談の内容</label>
+      <div class="chips" id="kind">
+        <label><input type="radio" name="k" value="金額だけ知りたい" checked>金額だけ知りたい</label>
+        <label><input type="radio" name="k" value="買取について聞きたい">買取について</label>
+        <label><input type="radio" name="k" value="仲介について聞きたい">仲介について</label>
+        <label><input type="radio" name="k" value="相続した部屋の相談">相続の相談</label>
+      </div></div>
+    <label>ご連絡のつきやすい時間帯<select id="tm"><option>いつでも</option><option>午前（9〜12時）</option><option>午後（12〜17時）</option><option>夕方以降（17〜22時）</option></select></label>
+    <label>ご質問など <em>任意</em><textarea id="ms" rows="3"></textarea></label>
+    <p class="fine" style="margin:0">ご入力いただいた内容は、このお問い合わせへのご連絡にのみ使います。</p>
+    <button class="btn act" type="submit">メールで送る</button>
+    <div class="done" id="done" role="status"><b>メールアプリが開きます。</b>開かない場合は、下の内容を mail@aoba-re.co.jp までお送りいただくか、お電話ください。<pre id="body"></pre></div>
+  </form>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>会社概要</h2>
+  <table class="co">
+    <tr><th>商号</th><td>あおば中央法務不動産株式会社</td></tr>
+    <tr><th>創業</th><td>1983年（創業43年）</td></tr>
+    <tr><th>免許</th><td>宅地建物取引業 宮城県知事免許(11)第002662号</td></tr>
+    <tr><th>所在地</th><td>〒980-0005 宮城県仙台市青葉区梅田町1-54</td></tr>
+    <tr><th>電話</th><td>022-352-7027（担当 荒川 090-2020-4443）</td></tr>
+    <tr><th>メール</th><td>mail@aoba-re.co.jp</td></tr>
+    <tr><th>Web</th><td><a href="https://aoba-re.co.jp/">aoba-re.co.jp</a></td></tr>
+  </table>
+</div></section>
+
+<footer>© あおば中央法務不動産株式会社　このページは、お手紙をお送りしたご所有者様向けのご案内です。</footer>
+<div class="dock"><a class="btn act" href="tel:0223527027">電話する</a><a class="btn ghost" style="border:1px solid var(--line)" href="#contact">金額を聞く</a></div>
+
+<script>
+{
+const f=document.getElementById('f'),done=document.getElementById('done'),pre=document.getElementById('body');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('nm')||!v('tl')){(v('nm')?document.getElementById('tl'):document.getElementById('nm')).focus();return}
+  const k=(f.querySelector('input[name=k]:checked')||{}).value||'';
+  const text=`セザール第二宮城野原 DMを見てのお問い合わせ\nお名前：${v('nm')}\nお電話：${v('tl')}\nお部屋番号：${v('rm')}\nご相談：${k}\nご連絡の時間帯：${v('tm')}\nご質問：${v('ms')}`;
+  pre.textContent=text;done.style.display='block';
+  location.href='mailto:mail@aoba-re.co.jp?subject='+encodeURIComponent('【DM】セザール第二宮城野原のご相談')+'&body='+encodeURIComponent(text);
+});
+}
+</script>
+</body>
+</html>
