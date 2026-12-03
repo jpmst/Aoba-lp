@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ノブレス長町南ルークス ご所有者様へ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 落ち着いた、誠実な地元の不動産会社からの手紙
+   IDEA: 所有者に届いた封書の続き。DMと同じ「2つの方法」を、手に取れる2枚のカードで見せる
+   PICTURE: 買取／仲介の2枚の提案カード（金額入り）が最初の画面の主役
+   COLOUR and TYPE: 深い葉の緑（ロゴの色）＋温かい紙色＋柿色の行動ボタン。見出しはNoto Serif JP、本文はNoto Sans JP
+   LAYOUT: 1列。電話ボタンは常に手の届く位置。スマホ優先 */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7f4ee,#141816);--paper:light-dark(#ffffff,#1d2320);--ink:light-dark(#1f2522,#ece9e2);
+--sub:light-dark(#525a56,#b4bab6);--line:light-dark(#d9d3c6,#36403b);--leaf:light-dark(#145c4f,#7fc4b2);
+--leafbg:light-dark(#145c4f,#0f3d35);--soft:light-dark(#eaf2ef,#1f2d29);--act:light-dark(#c4561c,#e57a3c);--onact:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Serif JP",serif;line-height:1.3;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,4.4vw,30px);margin-bottom:18px}
+a{color:var(--leaf)}
+.wrap{max-width:880px;margin:0 auto}
+.band{padding:clamp(32px,5vw,64px) max(5vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:light-dark(rgba(255,255,255,.94),rgba(20,24,22,.94));backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(4vw,14px)}
+.top img{height:34px;width:auto;display:block;border-radius:2px}
+.tel-s{display:inline-flex;align-items:center;gap:6px;background:var(--act);color:var(--onact);text-decoration:none;font-weight:700;padding:10px 14px;border-radius:999px;font-size:15px;min-height:44px;white-space:nowrap}
+.hero{background:var(--leafbg);color:#fff}
+.hero .to{display:inline-block;border:1px solid rgba(255,255,255,.55);padding:3px 12px;border-radius:999px;font-size:14px;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,46px);font-weight:900}
+.hero h1 small{display:block;font-size:.58em;font-weight:700;margin-top:8px;opacity:.92}
+.hero p{max-width:40em;color:#e3efeb;margin:16px 0 0}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.opt{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px 20px 18px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.opt .k{font-weight:700;color:var(--leaf);font-size:15px}
+.opt .k span{color:var(--sub);font-weight:500;font-size:13px;margin-left:6px}
+.opt .p{font-family:"Noto Serif JP",serif;font-weight:900;font-size:clamp(34px,6vw,44px);line-height:1.15;margin:8px 0 2px;white-space:nowrap}
+.opt .p small{font-size:.42em;margin-left:4px}
+.opt .c{font-size:13px;color:var(--sub);margin:0 0 12px}
+.opt ul{margin:0;padding:12px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:6px;font-size:15px}
+.opt li{padding-left:1.4em;position:relative}.opt li::before{content:"";position:absolute;left:2px;top:.55em;width:9px;height:5px;border:solid var(--leaf);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.either{margin-top:18px;background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.5);border-radius:10px;padding:12px 16px;text-align:center;font-weight:700}
+.fine{font-size:13px;color:var(--sub);margin:10px 0 0}.hero .fine{color:#cfe1db}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn.act{background:var(--act);color:var(--onact)}.btn.ghost{background:#fff;color:#145c4f}
+.btn:focus-visible,.tel-s:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f2b84b;outline-offset:2px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:22px}
+.who{font-weight:700;margin:0 0 12px}
+.wants{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wants li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;align-items:start}
+.wants b{background:var(--soft);color:var(--leaf);border-radius:6px;text-align:center;font-size:14px;padding:2px 0}
+.match{margin-top:16px;padding:12px 14px;border-radius:10px;background:var(--soft);font-weight:700;text-align:center}
+.ok{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.ok div{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}
+.ok b{display:block;color:var(--leaf);margin-bottom:4px}.ok span{font-size:15px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:var(--paper);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--soft);color:var(--leaf)}tbody th{white-space:nowrap;width:7.5em;color:var(--sub);font-weight:500}
+.camp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.camp div{background:var(--paper);border:2px solid var(--leaf);border-radius:12px;padding:16px}
+.camp small{color:var(--sub);display:block}.camp strong{font-family:"Noto Serif JP",serif;font-size:22px;display:block;margin:2px 0}
+.until{display:inline-block;background:var(--leaf);color:#fff;border-radius:6px;padding:2px 10px;font-weight:700;font-size:14px;margin-bottom:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;border:2px solid var(--leaf);color:var(--leaf);display:grid;place-items:center;font-weight:900;font-family:"Noto Serif JP",serif}
+.steps b{display:block}.steps span{color:var(--sub);font-size:15px}
+details{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}
+details p{margin:0 0 14px;color:var(--sub)}
+.contact{background:var(--leafbg);color:#fff}
+.contact h2{color:#fff}
+.telbig{display:block;font-family:"Noto Serif JP",serif;font-size:clamp(34px,8vw,52px);font-weight:900;color:#fff;text-decoration:none;line-height:1.2}
+.contact .sub{color:#d6e6e1}
+form{background:var(--paper);color:var(--ink);border-radius:14px;padding:22px;margin-top:24px;display:grid;gap:14px}
+label{font-weight:700;font-size:15px;display:grid;gap:6px}
+label em{font-style:normal;font-weight:500;color:var(--sub);font-size:13px}
+input,select,textarea{font:16px/1.5 inherit;font-family:inherit;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:500;min-height:44px;cursor:pointer}
+.chips input{width:auto;min-height:0}
+.done{display:none;background:var(--soft);border-radius:10px;padding:14px;color:var(--ink)}
+.done pre{white-space:pre-wrap;font:14px/1.6 inherit;font-family:inherit;margin:8px 0 0}
+.co{font-size:15px}.co th{width:8.5em}
+footer{text-align:center;font-size:13px;color:var(--sub);padding:24px 16px 90px}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:light-dark(rgba(255,255,255,.96),rgba(20,24,22,.96));border-top:1px solid var(--line)}
+.dock a{flex:1;min-height:50px;font-size:16px}
+@media(max-width:700px){.opts,.ok,.camp{grid-template-columns:minmax(0,1fr)}.top .tel-s{display:none}.dock{display:flex}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack th{padding-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px}.stack td::before{content:attr(data-l)"：";font-weight:700;color:var(--leaf)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){.opt{transition:transform .2s}.opt:hover{transform:translateY(-3px)}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="../assets/logo.jpg" alt="あおば中央法務不動産株式会社">
+  <a class="tel-s" href="tel:0223527027">お電話 022-352-7027</a>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <span class="to">ノブレス長町南ルークス ご所有者様へ</span>
+  <h1><span style="white-space:nowrap">ノブレス長町南ルークス</span>を、<small>すぐに購入したいお客様がいます。</small></h1>
+  <p>お手紙をご覧いただき、ありがとうございます。当社に「ノブレス長町南ルークスに住みたい」と、すぐにご購入いただけるお客様からご依頼をいただいております。ご売却のご予定がなくても構いません。一度お話しさせていただけないでしょうか。</p>
+  <div class="opts" style="grid-template-columns:minmax(0,1fr)">
+    <article class="opt">
+      <div class="k">お部屋の状態は、まったく問いません</div>
+      <ul><li>購入後にリフォームして住まれるため、どれだけ汚れていても大丈夫です</li><li>購入の準備が整っているお客様です。お話がまとまれば、すぐにご契約いただけます</li><li>「いくらで売れるのか知りたいだけ」というお問い合わせでも構いません</li></ul>
+    </article>
+  </div>
+  <p class="fine">※購入希望のお客様のご希望時期・お部屋の条件等により、ご紹介できない場合がございます。</p>
+  <div class="cta-row">
+    <a class="btn act" href="#contact">まずは話を聞いてみる</a>
+    <a class="btn ghost" href="tel:0223527027">電話で相談 022-352-7027</a>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>購入希望のお客様が探している条件</h2>
+  <div class="card">
+    <p class="who">仙台市内で住み替えを予定されている、ご家族のお客様です。</p>
+    <ul class="wants"><li><b>建物</b><span>地震に強い免震構造の、築年数の新しいマンションを希望されています</span></li><li><b>日当たり</b><span>南向きで、明るく風通しの良いお部屋が条件です</span></li><li><b>交通</b><span>地下鉄南北線「長町南」駅と「富沢」駅の両方を歩いて使える場所を探しています</span></li><li><b>買い物</b><span>ザ・モール仙台長町やララガーデン長町に歩いて行ける環境を希望されています</span></li></ul>
+    <div class="match">ノブレス長町南ルークスは、このすべての条件に当てはまります。</div>
+  </div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>買取と仲介、どちらが合っていますか</h2>
+  <table class="stack">
+    <thead><tr><th></th><th>当社の買取</th><th>購入希望の方への仲介</th></tr></thead>
+    <tbody>
+      <tr><th>売却価格</th><td>仲介より低めが一般的</td><td>相場に近い価格をめざせます</td></tr>
+      <tr><th>売れるまで</th><td>最短で数週間。時期を決めやすい</td><td>お客様との条件調整しだい</td></tr>
+      <tr><th>仲介手数料</th><td>かかりません</td><td>かかります（期間中は半額）</td></tr>
+      <tr><th>ご近所</th><td>広告・内覧がなく知られにくい</td><td>ご紹介のみで進めることもできます</td></tr>
+      <tr><th>向いている方</th><td>早く・確実に・内密に売りたい方</td><td>少しでも高く売りたい方</td></tr>
+    </tbody>
+  </table>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <span class="until">2027年3月31日まで</span>
+  <h2>期間限定のご案内</h2>
+  <div class="camp"><div><small>仲介でご売却の場合</small><strong>仲介手数料 半額</strong><span>期間中に専任媒介契約を結んだ売主様が対象です。</span></div><div><small>相続したお部屋の場合</small><strong>相続登記の手数料 0円</strong><span>相続したマンションのご売却を当社にお任せいただいた方が対象です。</span></div></div>
+  <p class="fine">※2つのキャンペーンの併用はできません。相続登記は提携司法書士が行い、登録免許税などの税金・実費は別途かかります。その他条件はお問い合わせください。</p>
+</div></section>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>ご売却までの流れ</h2>
+  <ol class="steps">
+    <li><div><b>ご相談・無料査定</b><span>お電話かフォームでご連絡ください。お部屋の状態と周辺の取引から、目安の金額をお伝えします。</span></div></li>
+    <li><div><b>買取か仲介かを一緒に選ぶ</b><span>両方の金額と期間を比べてから決められます。この時点で費用はかかりません。</span></div></li>
+    <li><div><b>売買契約</b><span>条件がまとまったら契約を結びます。重要な説明は宅地建物取引士が行います。</span></div></li>
+    <li><div><b>決済・お引き渡し</b><span>代金を受け取り、鍵をお渡しします。住宅ローンの返済も同じ日にまとめて行えます。</span></div></li>
+  </ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>よくあるご質問</h2>
+  <details><summary>住宅ローンが残っていても売れますか？</summary><p>売れます。売却代金でローンを返し、同じ日に抵当権を抹消するのが一般的です。</p></details>
+  <details><summary>住んだまま売ることはできますか？</summary><p>できます。お引き渡しの日は、お住み替えの予定に合わせてご相談いただけます。</p></details>
+  <details><summary>家具や荷物が残ったままでも大丈夫ですか？</summary><p>大丈夫です。当社の買取でも、リフォーム前提のお客様への仲介でも、お部屋の状態は問いません。</p></details>
+  <details><summary>相続した部屋で、名義が親のままです。</summary><p>売却の前に相続登記が必要です。提携の司法書士とまとめてお手伝いします。</p></details>
+  <details><summary>問い合わせたら、必ず売らないといけませんか？</summary><p>いいえ。金額を聞くだけでも構いません。売るかどうかは、お話を聞いてからゆっくりお決めください。</p></details>
+</div></section>
+
+<section class="contact band" id="contact"><div class="wrap">
+  <h2>まずはお気軽にご相談ください</h2>
+  <p class="sub">お電話には担当の荒川が出ます。金額だけのお問い合わせでも構いません。</p>
+  <a class="telbig" href="tel:0223527027">022-352-7027</a>
+  <p class="sub" style="margin:4px 0 0">担当 荒川の携帯　<a href="tel:09020204443" style="color:#fff">090-2020-4443</a>（9:00〜22:00）</p>
+  <form id="f" novalidate data-prop="ノブレス長町南ルークス">
+    <label>お名前<input id="nm" name="nm" autocomplete="name" required></label>
+    <label>お電話番号<input id="tl" name="tl" type="tel" autocomplete="tel" inputmode="tel" required></label>
+    <label>お部屋番号 <em>分かる範囲で</em><input id="rm" name="rm" placeholder="例：305号室"></label>
+    <div><label style="margin-bottom:6px">ご相談の内容</label>
+      <div class="chips">
+        <label><input type="radio" name="k" value="金額だけ知りたい" checked>金額だけ知りたい</label>
+        <label><input type="radio" name="k" value="買取について聞きたい">買取について</label>
+        <label><input type="radio" name="k" value="仲介について聞きたい">仲介について</label>
+        <label><input type="radio" name="k" value="相続した部屋の相談">相続の相談</label>
+      </div></div>
+    <label>ご連絡のつきやすい時間帯<select id="tm"><option>いつでも</option><option>午前（9〜12時）</option><option>午後（12〜17時）</option><option>夕方以降（17〜22時）</option></select></label>
+    <label>ご質問など <em>任意</em><textarea id="ms" rows="3"></textarea></label>
+    <p class="fine" style="margin:0">ご入力いただいた内容は、このお問い合わせへのご連絡にのみ使います。</p>
+    <button class="btn act" type="submit">メールで送る</button>
+    <div class="done" id="done" role="status"><b>メールアプリが開きます。</b>開かない場合は、下の内容を mail@aoba-re.co.jp までお送りいただくか、お電話ください。<pre id="body"></pre></div>
+  </form>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>会社概要</h2>
+  <table class="co">
+    <tr><th>商号</th><td>あおば中央法務不動産株式会社</td></tr>
+    <tr><th>創業</th><td>1983年（創業43年）</td></tr>
+    <tr><th>免許</th><td>宅地建物取引業 宮城県知事免許(11)第002662号</td></tr>
+    <tr><th>所在地</th><td>〒980-0005 宮城県仙台市青葉区梅田町1-54</td></tr>
+    <tr><th>電話</th><td>022-352-7027（担当 荒川 090-2020-4443）</td></tr>
+    <tr><th>メール</th><td>mail@aoba-re.co.jp</td></tr>
+    <tr><th>Web</th><td><a href="https://aoba-re.co.jp/">aoba-re.co.jp</a></td></tr>
+  </table>
+</div></section>
+
+<footer>© あおば中央法務不動産株式会社　このページは、お手紙をお送りしたご所有者様向けのご案内です。</footer>
+<div class="dock"><a class="btn act" href="tel:0223527027">電話する</a><a class="btn ghost" style="border:1px solid var(--line)" href="#contact">相談する</a></div>
+
+<script>
+{
+const f=document.getElementById('f'),done=document.getElementById('done'),pre=document.getElementById('body');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  if(!v('nm')||!v('tl')){(v('nm')?document.getElementById('tl'):document.getElementById('nm')).focus();return}
+  const k=(f.querySelector('input[name=k]:checked')||{}).value||'';
+  const prop=f.dataset.prop;
+  const text=`${prop} DMを見てのお問い合わせ\nお名前：${v('nm')}\nお電話：${v('tl')}\nお部屋番号：${v('rm')}\nご相談：${k}\nご連絡の時間帯：${v('tm')}\nご質問：${v('ms')}`;
+  pre.textContent=text;done.style.display='block';
+  location.href='mailto:mail@aoba-re.co.jp?subject='+encodeURIComponent('【DM】'+prop+'のご相談')+'&body='+encodeURIComponent(text);
+});
+}
+</script>
+</body>
+</html>

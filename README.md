@@ -11,6 +11,8 @@ GitHubのmainに置くと、Cloudflare Workers（静的サイト）で自動公�
 | /goshobashi/ | 五橋パーク・ホームズ仙台中央アーバンコート | 買取・仲介版（3,300万円前後） |
 | /grandpalace/ | グランドパレス宮町ソレアード | 購入希望者版 |
 | /cesar/ | セザール第二宮城野原 | 買取・仲介版（1,700万円前後） |
+| /luxe/ | ノブレス長町南ルークス | 購入希望者版 |
+| /tomizawa/ | ノブレス富沢WEST | 購入希望者版 |
 
 ## 作り方
 - 物件を増やす：`tools/make_lp.py` の PROPS に1件足して `python3 tools/make_lp.py` を実行し、mainにpush
