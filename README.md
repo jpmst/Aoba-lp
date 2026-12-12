@@ -17,6 +17,7 @@ GitHubのmainに置くと、Cloudflare Workers（静的サイト）で自動公�
 | /silvista/ | レーベン仙台SILVISTA | 購入希望者版 |
 | /nagamachihigashi/ | ダイアパレス長町東 | 購入希望者版 |
 | /excellent8/ | エクセレントエイト | 購入希望者版 |
+| /minamisendai5/ | ライオンズマンション南仙台第5 | 購入希望者版 |
 
 ## 作り方
 - 物件を増やす：`tools/make_lp.py` の PROPS に1件足して `python3 tools/make_lp.py` を実行し、mainにpush
