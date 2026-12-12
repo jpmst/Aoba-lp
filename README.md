@@ -21,6 +21,7 @@ GitHubのmainに置くと、Cloudflare Workers（静的サイト）で自動公�
 | /nakajimacho/ | コープ野村中島丁 | 購入希望者版 |
 | /sunheights/ | 長町サンハイツ | 購入希望者版 |
 | /matsuo/ | 松尾マンション | 購入希望者版 |
+| /keikyu/ | 京急仙台プラザ | 購入希望者版 |
 
 ## 作り方
 - 物件を増やす：`tools/make_lp.py` の PROPS に1件足して `python3 tools/make_lp.py` を実行し、mainにpush
