@@ -31,3 +31,9 @@ GitHubのmainに置くと、Cloudflare Workers（静的サイト）で自動公�
 - このリポジトリは公開（Public）。**所有者の氏名・住所・部屋番号・登記の情報は絶対に置かない**
 - 全ページ検索に出さない（noindex。`public/_headers` でも指定）
 - Cloudflareのサブドメイン（aoba-re）とWorker名（aoba-lp）は変えない。変えると配布済みDMのQRが開かなくなる
+
+## 閲覧通知（2026/12/13追加）
+- `src/index.js` が全リクエストを受け、ページはそのまま返す。`utm_source=dm|flyer` 付きで開かれたときだけ、Cloudflare の Secret `NOTIFY_URL`（Google Apps Script のウェブアプリURL）へ通知する
+- Apps Script 側がスプレッドシート「DM・チラシ 専用ページ閲覧ログ」に記録し、メールで知らせる（コードは非公開のプロジェクト側で管理）
+- `NOTIFY_URL` はこの公開リポジトリには書かない。未設定ならページを返すだけ
+- 新しい物件ページを足したら、Apps Script の `NAMES` にも物件名を足す

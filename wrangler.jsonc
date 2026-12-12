@@ -1,8 +1,13 @@
 {
   // あおば中央法務不動産 チラシ・DM用ページ（Cloudflare Workers の静的サイト）
+  // src/index.js がページを返しつつ、QRから開かれたら Secret「NOTIFY_URL」へ通知する
   "name": "aoba-lp",
+  "main": "src/index.js",
   "compatibility_date": "2025-06-05",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "observability": { "enabled": true }
 }
